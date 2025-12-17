@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell YouTube Channel - SelloraHubOfficial</title>
+    
+    <!-- USING SAME UI STYLE AS MAIN WEBSITE -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://i.ibb.co/ZzZXDD20/IMG-20251217-WA0000.jpg" type="image/jpeg">
+    
+    <style>
+        /* ADDITIONAL STYLES SPECIFIC TO SELL PAGE */
+        .sell-container {
+            padding: 100px 20px 60px;
+            min-height: 100vh;
+            background: var(--primary);
+        }
+        
+        .sell-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .sell-title {
+            color: var(--text);
+            margin-bottom: 15px;
+            font-size: 2.5rem;
+        }
+        
+        .sell-subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .sell-form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            padding: 40px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--text);
+            font-weight: 500;
+            font-size: 1rem;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 14px 16px;
+            background: var(--primary);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            color: var(--text);
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+        
+        select.form-control {
+            cursor: pointer;
+        }
+        
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .whatsapp-info {
+            background: rgba(37, 211, 102, 0.1);
+            border: 1px solid rgba(37, 211, 102, 0.3);
+            border-radius: var(--radius);
+            padding: 20px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .whatsapp-info i {
+            color: #25D366;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .whatsapp-info p {
+            color: var(--text);
+            margin: 5px 0;
+        }
+        
+        .btn-submit {
+            width: 100%;
+            padding: 16px;
+            font-size: 1.1rem;
+            background: var(--success);
+            margin-top: 10px;
+        }
+        
+        .btn-submit:hover {
+            background: #0DA571;
+            transform: translateY(-2px);
+        }
+        
+        .required {
+            color: var(--danger);
+        }
+        
+        @media (max-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+            
+            .sell-form-container {
+                padding: 25px 20px;
+            }
+            
+            .sell-title {
+                font-size: 2rem;
+            }
+            
+            .sell-container {
+                padding: 80px 15px 40px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .sell-title {
+                font-size: 1.8rem;
+            }
+            
+            .sell-subtitle {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation - Using same as main website -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand" onclick="window.location.href='index.html'">
+                <img src="https://i.ibb.co/ZzZXDD20/IMG-20251217-WA0000.jpg" alt="SelloraHubOfficial Logo" class="logo">
+                <span class="brand-name">SelloraHubOfficial</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#channels">Buy Channel</a>
+                <a href="sell.html" style="color: var(--accent);">Sell Channel</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="index.html">Home</a>
+            <a href="index.html#channels">Buy Channel</a>
+            <a href="sell.html" style="color: var(--accent);">Sell Channel</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </div>
+
+    <!-- Sell Container -->
+    <div class="sell-container">
+        <div class="container">
+            <div class="sell-header">
+                <h1 class="sell-title">Sell Your YouTube Channel</h1>
+                <p class="sell-subtitle">Fill out the form below to list your YouTube channel for sale. Our team will review your details and contact you shortly.</p>
+            </div>
+            
+            <div class="sell-form-container">
+                <form id="sellForm">
+                    <!-- Channel Name -->
+                    <div class="form-group">
+                        <label for="channelName">Channel Name <span class="required">*</span></label>
+                        <input type="text" id="channelName" class="form-control" placeholder="Enter your YouTube channel name" required>
+                    </div>
+                    
+                    <!-- Category -->
+                    <div class="form-group">
+                        <label for="category">Channel Category <span class="required">*</span></label>
+                        <select id="category" class="form-control" required>
+                            <option value="" disabled selected>Select category</option>
+                            <option value="Gaming">Gaming</option>
+                            <option value="Music">Music</option>
+                            <option value="News">News</option>
+                            <option value="Education">Education</option>
+                            <option value="Entertainment">Entertainment</option>
+                            <option value="Technology">Technology</option>
+                            <option value="Lifestyle">Lifestyle</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Subscribers and Monetization -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="subscribers">Subscribers Count <span class="required">*</span></label>
+                            <input type="number" id="subscribers" class="form-control" placeholder="e.g. 10000" min="0" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="monetized">Monetization Status <span class="required">*</span></label>
+                            <select id="monetized" class="form-control" required>
+                                <option value="" disabled selected>Select status</option>
+                                <option value="Yes">Yes (Monetized)</option>
+                                <option value="No">No (Not Monetized)</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Price and Channel Link -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="price">Expected Price (₹) <span class="required">*</span></label>
+                            <input type="number" id="price" class="form-control" placeholder="e.g. 50000" min="0" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="channelLink">YouTube Channel Link <span class="required">*</span></label>
+                            <input type="url" id="channelLink" class="form-control" placeholder="https://www.youtube.com/@yourchannel" required>
+                        </div>
+                    </div>
+                    
+                    <!-- WhatsApp Number -->
+                    <div class="form-group">
+                        <label for="whatsappNumber">Your WhatsApp Number <span class="required">*</span></label>
+                        <input type="tel" id="whatsappNumber" class="form-control" placeholder="e.g. 919876543210" required>
+                        <small style="color: var(--text-secondary); margin-top: 5px; display: block;">
+                            Include country code (e.g., 91 for India)
+                        </small>
+                    </div>
+                    
+                    <!-- Description -->
+                    <div class="form-group">
+                        <label for="description">Short Description</label>
+                        <textarea id="description" class="form-control" placeholder="Describe your channel content, niche, audience demographics, etc. (Optional)"></textarea>
+                    </div>
+                    
+                    <!-- WhatsApp Info -->
+                    <div class="whatsapp-info">
+                        <i class="fab fa-whatsapp"></i>
+                        <p><strong>Submit via WhatsApp</strong></p>
+                        <p>Form will open WhatsApp with pre-filled message</p>
+                        <p>Our team will contact you within 24 hours</p>
+                    </div>
+                    
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn-primary btn-submit">
+                        <i class="fab fa-whatsapp"></i> Send Details on WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer - Using same as main website -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="https://i.ibb.co/ZzZXDD20/IMG-20251217-WA0000.jpg" alt="SelloraHubOfficial Logo" class="footer-logo">
+                    <div class="brand-info">
+                        <h3>SelloraHubOfficial</h3>
+                        <p>Premium YouTube Channel Marketplace</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#channels">Buy Channel</a></li>
+                        <li><a href="sell.html">Sell Channel</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Developer</h4>
+                    <div class="developer-info">
+                        <p>Developed by</p>
+                        <h5>ARTN LABS</h5>
+                        <p>All Rights Reserved © <span id="currentYear"></span></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="footerYear"></span> SelloraHubOfficial | Developed by ARTN LABS</p>
+                <p class="disclaimer">All YouTube channel transactions are between buyer and seller. We facilitate secure transfers only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        document.getElementById('footerYear').textContent = new Date().getFullYear();
+        
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.mobile-menu').classList.toggle('active');
+        });
+        
+        // Close mobile menu on link click
+        document.querySelectorAll('.mobile-menu-content a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.mobile-menu').classList.remove('active');
+            });
+        });
+        
+        // Form submission handler
+        document.getElementById('sellForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const channelName = document.getElementById('channelName').value.trim();
+            const category = document.getElementById('category').value;
+            const subscribers = document.getElementById('subscribers').value;
+            const monetized = document.getElementById('monetized').value;
+            const price = document.getElementById('price').value;
+            const channelLink = document.getElementById('channelLink').value.trim();
+            const whatsappNumber = document.getElementById('whatsappNumber').value.trim();
+            const description = document.getElementById('description').value.trim();
+            
+            // Format price with Indian Rupee symbol
+            const formattedPrice = new Intl.NumberFormat('en-IN', {
+                style: 'currency',
+                currency: 'INR',
+                maximumFractionDigits: 0
+            }).format(price);
+            
+            // Create WhatsApp message
+            const message = `Hello ARTN LABS,
+I want to sell my YouTube Channel.
+
+Channel Name: ${channelName}
+Category: ${category}
+Subscribers: ${subscribers}
+Monetized: ${monetized}
+Expected Price: ${formattedPrice}
+Channel Link: ${channelLink}
+Seller WhatsApp: ${whatsappNumber}
+Description: ${description || 'Not provided'}`;
+            
+            // Encode message for URL
+            const encodedMessage = encodeURIComponent(message);
+            
+            // CLIENT'S WHATSAPP NUMBER - UPDATED
+            const targetWhatsAppNumber = "916296602571";
+            
+            // Create WhatsApp URL
+            const whatsappURL = `https://wa.me/${targetWhatsAppNumber}?text=${encodedMessage}`;
+            
+            // Open WhatsApp in new tab
+            window.open(whatsappURL, '_blank');
+            
+            // Optional: Show success message
+            alert('Opening WhatsApp... Please send the pre-filled message to complete your submission.');
+            
+            // Optional: Reset form after submission
+            // this.reset();
+        });
+        
+        // Format WhatsApp number as user types
+        document.getElementById('whatsappNumber').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            e.target.value = value;
+        });
+    </script>
+</body>
+</html>

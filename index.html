@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>SelloraHubOfficial - Premium YouTube Channel Marketplace</title>
+    <meta name="description" content="Buy and sell monetized YouTube channels. Verified channels with instant transfer. Trusted marketplace for YouTube entrepreneurs.">
+    <meta name="keywords" content="YouTube channels, buy YouTube channel, sell YouTube channel, monetized channels, YouTube marketplace">
+    <meta name="author" content="ARTN LABS">
+    <meta property="og:title" content="SelloraHubOfficial - Premium YouTube Channel Marketplace">
+    <meta property="og:description" content="Buy and sell monetized YouTube channels instantly">
+    <meta property="og:image" content="https://i.ibb.co/ZzZXDD20/IMG-20251217-WA0000.jpg">
+    <meta property="og:url" content="https://sellorahubofficial.com">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "SelloraHubOfficial",
+        "url": "https://sellorahubofficial.com",
+        "logo": "https://i.ibb.co/ZzZXDD20/IMG-20251217-WA0000.jpg",
+        "description": "Premium YouTube Channel Marketplace",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91-6296602571",
+            "contactType": "Customer Service",
+            "availableLanguage": "English"
+        }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://i.ibb.co/ZzZXDD20/IMG-20251217-WA0000.jpg" type="image/jpeg">
+</head>
+<body>
+    <!-- Site Lock Overlay -->
+    <div id="siteLockOverlay" class="lock-overlay">
+        <div class="lock-modal">
+            <div class="lock-icon">
+                <i class="fas fa-lock"></i>
+            </div>
+            <h2>Site Temporarily Locked</h2>
+            <p id="lockMessage">Site temporarily locked by ARTN LABS due to pending payment.</p>
+            <div class="password-input">
+                <input type="password" id="unlockPassword" placeholder="Enter unlock password">
+                <button id="unlockBtn" class="btn-primary">
+                    <i class="fas fa-key"></i> Unlock Site
+                </button>
+            </div>
+            <p id="lockError" class="error-message"></p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="https://i.ibb.co/ZzZXDD20/IMG-20251217-WA0000.jpg" alt="SelloraHubOfficial Logo" class="logo">
+                <span class="brand-name">SelloraHubOfficial</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#channels">Buy Channel</a>
+                <a href="sell.html" style="color: var(--accent); font-weight: 600;">Sell Channel</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#contact">Contact</a>
+                <a href="privacy-policy.html">Privacy</a>
+                <a href="terms-conditions.html">Terms</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="#home">Home</a>
+            <a href="#channels">Buy Channel</a>
+            <a href="sell.html" style="color: var(--accent); font-weight: 600;">Sell Channel</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#contact">Contact</a>
+            <a href="privacy-policy.html">Privacy</a>
+            <a href="terms-conditions.html">Terms</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Premium YouTube Channel Marketplace</h1>
+                <p class="hero-subtitle">Buy & Sell Verified, Monetized YouTube Channels Instantly</p>
+                
+                <div class="hero-buttons">
+                    <a href="#channels" class="btn-primary">
+                        <i class="fas fa-shopping-cart"></i> Browse Channels
+                    </a>
+                    <a href="sell.html" class="btn-primary" style="background: var(--success);">
+                        <i class="fas fa-dollar-sign"></i> Sell Your Channel
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" id="totalChannels">0</span>
+                        <span class="stat-label">Channels Listed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="totalSubscribers">0</span>
+                        <span class="stat-label">Total Subscribers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="monetizedCount">0</span>
+                        <span class="stat-label">Monetized Channels</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Browse Channels</h3>
+                    <p>Explore our verified YouTube channels with detailed analytics and demo videos.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Contact via WhatsApp</h3>
+                    <p>Click "Buy Now" to automatically message us on WhatsApp with channel details.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Instant Transfer</h3>
+                    <p>Complete secure payment and receive channel credentials instantly.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-upload"></i>
+                    </div>
+                    <h3>Sell Your Channel</h3>
+                    <p>List your channel in minutes. We handle marketing and find serious buyers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Channels Section -->
+    <section id="channels" class="section channels-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Available Channels</h2>
+                <div class="filters">
+                    <select id="monetizationFilter" class="filter-select">
+                        <option value="all">All Channels</option>
+                        <option value="Yes">Monetized Only</option>
+                        <option value="No">Non-Monetized</option>
+                    </select>
+                    <select id="sortFilter" class="filter-select">
+                        <option value="newest">Newest First</option>
+                        <option value="subscribers">Most Subscribers</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="channels-grid" id="channelsContainer">
+                <!-- Channels will be loaded here dynamically -->
+                <div class="loading-spinner">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Loading channels...</p>
+                </div>
+            </div>
+            
+            <div class="no-channels" id="noChannelsMessage" style="display: none;">
+                <i class="fas fa-video-slash"></i>
+                <h3>No Channels Available</h3>
+                <p>Check back soon for new listings!</p>
+            </div>
+            
+            <!-- SELL YOUR CHANNEL CTA -->
+            <div class="sell-cta" style="text-align: center; margin-top: 50px; padding: 40px; background: rgba(99, 102, 241, 0.1); border-radius: var(--radius); border: 1px solid var(--border);">
+                <h3 style="color: var(--text); margin-bottom: 15px;">Want to Sell Your YouTube Channel?</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 25px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    List your channel with us and reach thousands of potential buyers. Quick verification, secure transactions, and best prices.
+                </p>
+                <a href="sell.html" class="btn-primary" style="background: var(--success); padding: 15px 40px; font-size: 1.1rem;">
+                    <i class="fas fa-dollar-sign"></i> Start Selling Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>WhatsApp Business</h3>
+                            <p>+91 62966 02571</p>
+                            <a href="https://wa.me/916296602571?text=Hello%20SelloraHubOfficial,%20I%20want%20to%20inquire%20about%20buying%20a%20YouTube%20channel." 
+                               class="btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Message Us
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Business Hours</h3>
+                            <p>Monday - Sunday: 10 AM - 8 PM IST</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Sell Your Channel</h3>
+                            <p>Have a YouTube channel to sell?</p>
+                            <a href="sell.html" class="btn-primary" style="background: var(--success); margin-top: 10px;">
+                                <i class="fas fa-upload"></i> List Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="https://i.ibb.co/ZzZXDD20/IMG-20251217-WA0000.jpg" alt="SelloraHubOfficial Logo" class="footer-logo">
+                    <div class="brand-info">
+                        <h3>SelloraHubOfficial</h3>
+                        <p>Premium YouTube Channel Marketplace</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#channels">Buy Channel</a></li>
+                        <li><a href="sell.html">Sell Channel</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/sellorahub_oficial?igsh=MTRkcjNobTlkdzkxbg==" class="social-link instagram-placeholder" title="Instagram (Coming Soon)">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                            <span class="INSTAGRAM ">(FOR INFO)</span>
+                        </a>
+                        <a href="https://wa.me/916296602571" class="social-link whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Developer</h4>
+                    <div class="developer-info">
+                        <p>Developed by</p>
+                        <h5>ARTN LABS</h5>
+                        <p>All Rights Reserved © 2025</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> SelloraHubOfficial | Developed by ARTN LABS</p>
+                <p class="disclaimer">All YouTube channel transactions are between buyer and seller. We facilitate secure transfers only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h3 id="videoModalTitle">Demo Video</h3>
+                <div class="video-container">
+                    <iframe id="demoVideoIframe" width="560" height="315" 
+                            src="" 
+                            title="YouTube video player" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script type="module" src="firebase.js"></script>
+    <script src="main.js"></script>
+    <script>
+        // Add hero-buttons style
+        const style = document.createElement('style');
+        style.textContent = `
+            .hero-buttons {
+                display: flex;
+                gap: 20px;
+                margin: 30px 0;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            
+            .hero-buttons .btn-primary {
+                padding: 15px 30px;
+                font-size: 1.1rem;
+            }
+            
+            @media (max-width: 768px) {
+                .hero-buttons {
+                    flex-direction: column;
+                    align-items: center;
+                }
+                
+                .hero-buttons .btn-primary {
+                    width: 100%;
+                    max-width: 300px;
+                }
+            }
+            
+            .sell-cta {
+                transition: var(--transition);
+            }
+            
+            .sell-cta:hover {
+                transform: translateY(-5px);
+                border-color: var(--accent);
+            }
+            
+            /* REMOVE 5 CLICK SYSTEM FROM LOGO */
+            .nav-brand {
+                cursor: default !important;
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // REMOVE 5 CLICK SYSTEM
+        // Logo pe click event hatana
+        document.querySelector('.nav-brand').onclick = null;
+        document.querySelector('.logo').onclick = null;
+    </script>
+</body>
+</html>
